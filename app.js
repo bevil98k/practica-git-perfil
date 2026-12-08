@@ -1,4 +1,4 @@
-const rolActual = "Pendiente";
+const rolActual = "Administrador";
 
 document.getElementById("estado-rol").textContent = "Rol : " + rolActual;
 document.getElementById("btn-info").addEventListener("click", () => {
