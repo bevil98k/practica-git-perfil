@@ -1,3 +1,6 @@
 const rolActual = "Pendiente";
 
 document.getElementById("estado-rol").textContent = "Rol : " + rolActual;
+document.getElementById("btn-info").addEventListener("click", () => {
+  alert("Perfil cargado correctamente");
+});
